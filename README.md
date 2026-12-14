@@ -13,6 +13,8 @@ Every lesson is a notebook you run yourself: the idea in plain terms, a worked e
 | [Pipeline expectations: warn, drop, fail + quarantine](lessons/pipeline-expectations/) | Intermediate |
 | [Rebuild unique_roles(): window functions](lessons/window-functions-unique-roles/) | Intermediate |
 
+**Keep open at work:** [Back-pocket queries: 10 checks for when a number looks wrong](lessons/back-pocket-queries/)
+
 New to Spark? Start with the beginner lessons, in order.
 
 ## How to use a lesson
