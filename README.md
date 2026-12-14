@@ -10,6 +10,7 @@ Every lesson is a notebook you run yourself: the idea in plain terms, a worked e
 | [Loading files: CSV, JSON, Parquet](lessons/loading-files/) | Beginner |
 | [NULL 101: the bugs that don't throw errors](lessons/null-101/) | Beginner |
 | [Reading files with messy names](lessons/messy-file-names/) | Beginner |
+| [List comprehensions + `create_map`](lessons/list-comprehension-create-map/) | Beginner |
 | [Pipeline expectations: warn, drop, fail + quarantine](lessons/pipeline-expectations/) | Intermediate |
 | [Rebuild unique_roles(): window functions](lessons/window-functions-unique-roles/) | Intermediate |
 
