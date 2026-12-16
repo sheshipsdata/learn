@@ -1,0 +1,12 @@
+# Your answers. Put each one after the = sign, then save.
+# In nano: Ctrl+O then Enter to save, Ctrl+X to exit.
+empty_file=
+unfinished_file=
+rows_dec05=
+missing_price_dec01=
+repeated_header_file=
+duplicate_ticket=
+extra_comma_ticket=
+windows_file=
+gz_rows=
+no_venue_event=

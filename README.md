@@ -11,6 +11,7 @@ Every lesson is a notebook you run yourself: the idea in plain terms, a worked e
 | [NULL 101: the bugs that don't throw errors](lessons/null-101/) | Beginner |
 | [Reading files with messy names](lessons/messy-file-names/) | Beginner |
 | [List comprehensions + `create_map`](lessons/list-comprehension-create-map/) | Beginner |
+| [The command line for data engineers](lessons/command-line/) (runs in GitHub Codespaces) | Beginner |
 | [Pipeline expectations: warn, drop, fail + quarantine](lessons/pipeline-expectations/) | Intermediate |
 | [Rebuild unique_roles(): window functions](lessons/window-functions-unique-roles/) | Intermediate |
 
