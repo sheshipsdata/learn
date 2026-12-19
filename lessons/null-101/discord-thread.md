@@ -19,7 +19,7 @@ Real example: in the DE Job Market Lakehouse, **150 of 355 postings had no pay l
 • what `count` and `avg` do with NULLs
 • `coalesce` and NULL-safe equals
 
-📓 **Grab the notebook:** `beginner3-nulls-practice.ipynb` (attached). In Databricks Free Edition: **Workspace → Import → File**.
+📓 **Grab the notebook:** `beginner3-nulls-practice.ipynb` (attached). Works in any notebook with PySpark 3.5+ (Databricks, Fabric, Glue, EMR, Jupyter, Colab…).
 
 ⏱️ ~10 min 🧵
 

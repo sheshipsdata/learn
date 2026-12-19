@@ -1,7 +1,7 @@
 ━━━━━━━━ FORUM POST SETUP (not a message) ━━━━━━━━
 Channel: #code-practice (forum)
 Title: 🌱 Beginner 2 · Loading files (CSV, JSON, Parquet)
-Tags: Beginner, PySpark, Databricks
+Tags: Beginner, PySpark
 Attach to the first message: beginner2-loading-files-practice.ipynb
 Then paste each REPLY below as its own message in the post, in order.
 
@@ -17,7 +17,7 @@ Then paste each REPLY below as its own message in the post, in order.
 • use the **safe pattern**: load as text, convert with `try_cast`, catch every bad value
 • know why Parquet saves you from all this
 
-📓 **Grab the notebook:** `beginner2-loading-files-practice.ipynb` (attached). In Databricks Free Edition: **Workspace → Import → File**. The first cell creates a small Unity Catalog **volume** (a folder for files) and writes the practice files into it.
+📓 **Grab the notebook:** `beginner2-loading-files-practice.ipynb` (attached). Works in any notebook with PySpark 3.5+ (Databricks, Fabric, Glue, EMR, Jupyter, Colab…). The first cells write the practice files for you; a small table says which folder to use on your platform.
 
 ⏱️ ~10 min. Finish Beginner 1 first if `.select()` and `.where()` are new to you. 🧵
 
@@ -97,7 +97,7 @@ typed = (raw
   .withColumn("pay_min_num", F.expr("try_cast(pay_min AS INT)"))
   .withColumn("posted_date", F.expr("try_cast(posted_on AS DATE)")))
 ```
-`try_cast` returns **NULL** when a value doesn't fit. Why not plain `cast`? On Databricks and Spark 4, `CAST('120k' AS INT)` **stops the job with an error**.
+`try_cast` returns **NULL** when a value doesn't fit. Why not plain `cast`? With ANSI mode on (the default in Spark 4 and most platforms today), `CAST('120k' AS INT)` **stops the job with an error**.
 
 **A bad value = there was text, but the converted value is NULL:**
 ```python
@@ -123,11 +123,11 @@ spark.read.parquet(f"{BASE}/postings_parquet").printSchema()
  |-- pay_min: integer
  |-- posted_on: date
 ```
-No header, no schema, no options needed when reading it back. (Parquet saves a **folder** of files, not one file. In a lakehouse you'll usually save a **Delta table**, which is Parquet plus a change log.)
+No header, no schema, no options needed when reading it back. (Parquet saves a **folder** of files, not one file. In a lakehouse you'll usually save a **table format** like Delta Lake or Iceberg, which is Parquet plus a change log.)
 
 **JSON** (quick look): `spark.read.json(path)` reads nested data as a `struct` (`pay.min`, `pay.max`) and lists as an `array`.
 
-**In the real lakehouse project**, Databricks **Auto Loader** does a version of the safe pattern for you: values that don't fit the schema land in a `_rescued_data` column instead of disappearing.
+**Good to know:** many ingestion tools do a version of the safe pattern for you. Databricks Auto Loader, for example, puts values that don't fit the schema in a `_rescued_data` column instead of dropping them. Knowing the pattern yourself works on any platform.
 
 ━━━━━━━━ REPLY 7 ━━━━━━━━
 ### 3️⃣ Your turn: a music plays export 🎧
