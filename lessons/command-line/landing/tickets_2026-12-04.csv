@@ -1,0 +1,17 @@
+ticket_id,event_id,venue,section,price,sold_at
+T3059,E102,The Lantern,Mezzanine,40.00,2026-12-04T12:52:00
+T3060,E106,Oak Street Stage,Mezzanine,40.00,2026-12-04T14:34:00
+T3061,E101,Riverside Hall,Floor,40.00,2026-12-04T22:58:00
+T3062,E101,Riverside Hall,Floor,40.00,2026-12-04T22:51:00
+T3063,E104,Oak Street Stage,Floor,45.00,2026-12-04T14:38:00
+T3064,E101,Riverside Hall,GA,55.00,2026-12-04T21:17:00
+T3065,E102,The Lantern,Floor,25.00,2026-12-04T22:38:00
+T3066,E105,The Lantern,Balcony,25.00,2026-12-04T14:03:00
+T3067,E105,The Lantern,GA,30.00,2026-12-04T15:21:00
+T3075,E105,Riverside Hall, East Wing,Balcony,25.00,2026-12-04T18:18:00
+T3069,E102,The Lantern,Mezzanine,80.00,2026-12-04T11:29:00
+T3070,E101,Riverside Hall,Floor,45.00,2026-12-04T22:10:00
+T3071,E104,Oak Street Stage,Balcony,55.00,2026-12-04T20:38:00
+T3072,E106,Oak Street Stage,Floor,65.00,2026-12-04T14:59:00
+T3073,E102,The Lantern,Mezzanine,35.00,2026-12-04T22:27:00
+T3074,E106,Oak Street Stage,GA,40.00,2026-12-04T20:50:00

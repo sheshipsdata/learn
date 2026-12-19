@@ -1,0 +1,8 @@
+ticket_id,event_id,venue,section,price,sold_at
+T3093,E102,The Lantern,GA,45.00,2026-12-07T13:14:00
+T3094,E104,Oak Street Stage,Floor,80.00,2026-12-07T22:49:00
+T3095,E106,Oak Street Stage,Floor,65.00,2026-12-07T21:24:00
+T3096,E103,Riverside Hall,Balcony,40.00,2026-12-07T09:02:00
+T3097,E106,Oak Street Stage,Balcony,55.00,2026-12-07T13:26:00
+T3098,E106,Oak Street Stage,Balcony,25.00,2026-12-07T16:47:00
+T31

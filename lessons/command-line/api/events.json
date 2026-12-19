@@ -1,0 +1,43 @@
+[
+  {
+    "event_id": "E101",
+    "artist": "Nova Reign",
+    "venue": "Riverside Hall",
+    "date": "2026-12-19",
+    "capacity": 1200
+  },
+  {
+    "event_id": "E102",
+    "artist": "The Schemas",
+    "venue": "The Lantern",
+    "date": "2026-12-20",
+    "capacity": 450
+  },
+  {
+    "event_id": "E103",
+    "artist": "Kafka Hearts",
+    "venue": "Riverside Hall",
+    "date": "2026-12-21",
+    "capacity": 1200
+  },
+  {
+    "event_id": "E104",
+    "artist": "Delta Lake Kids",
+    "venue": "Oak Street Stage",
+    "date": "2026-12-27",
+    "capacity": 800
+  },
+  {
+    "event_id": "E105",
+    "artist": "Null Island",
+    "date": "2026-12-28",
+    "capacity": 450
+  },
+  {
+    "event_id": "E106",
+    "artist": "Lazy Eval",
+    "venue": "Oak Street Stage",
+    "date": "2026-12-31",
+    "capacity": 800
+  }
+]
