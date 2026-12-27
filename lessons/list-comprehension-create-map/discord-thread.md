@@ -3,7 +3,7 @@ Channel: #code-practice (forum)
 Title: 🐍 List comprehensions + create_map
 Tags: Beginner, PySpark
 Attach to the first message: list-comprehension-create-map-practice.ipynb
-Then paste each REPLY below as its own message in the post, in order.
+Then paste each REPLY below as its own message in the post, in order (1, 1b, 2, …).
 
 ━━━━━━━━ FIRST MESSAGE (the post body) ━━━━━━━━
 ## 🐍 Code practice: list comprehensions + `create_map`
@@ -45,6 +45,28 @@ Add a filter with `if` at the end:
 ```
 `.items()` gives `(key, value)` pairs, and `source, rank` unpacks each pair into two names.
 
+━━━━━━━━ REPLY 1b ━━━━━━━━
+### 🧠 How to remember the order
+The result comes **first**, even though it's computed last. Three tricks:
+
+**1. Read it like SQL**
+```
+SELECT title      FROM tracks                   WHERE minutes > 3
+[      title  for title, minutes in tracks  if  minutes > 3     ]
+```
+Keep → `for … in` → `if`. Same order you already know.
+
+**2. Say it out loud:** "Give me **title**, for each **title, minutes** in **tracks**, if **minutes > 3**."
+
+**3. Start from the loop.** The `for` and `if` stay in order (top to bottom → left to right). Only what's in `.append()` jumps to the front.
+
+⚠️ **Two `if`s:** `if` alone goes at the **end** (drops items). `if … else …` goes at the **front** (keeps every item):
+```python
+[r for r in ranks if r == 1]                   # filter
+["top" if r == 1 else "other" for r in ranks]  # choice
+```
+`[r for r in ranks if r == 1 else 0]` is a SyntaxError.
+
 ━━━━━━━━ REPLY 2 ━━━━━━━━
 ### 2️⃣ Two `for`s = a loop inside a loop
 `create_map` wants one **flat** list: `key1, value1, key2, value2…`
@@ -62,7 +84,7 @@ for k, v in SOURCE_PRIORITY.items():   # outer: each pair
 ```
 ['greenhouse', 1, 'lever', 1, 'serpapi', 2, 'adzuna', 3]
 ```
-💡 **Trick:** read the `for`s left to right, exactly like nested loops top to bottom.
+💡 **Trick:** the `for`s go in the same order you'd indent them: outer first, inner second. Flip them and you get a `NameError` (or a wrong answer).
 
 ━━━━━━━━ REPLY 3 ━━━━━━━━
 ### 3️⃣ `*` unpacks a list into arguments
