@@ -19,7 +19,7 @@ Our rule: **the employer's own posting wins over aggregators.** Today we take ap
 • `row_number()` to pick a winner
 • `collect_set` / `max` over a window for group-level columns, plus the sneaky bug that breaks them
 
-📓 **Grab the notebook:** `lesson2-unique-roles-practice.ipynb` (attached). Databricks Free Edition: **Workspace → Import → File**.
+📓 **Grab the notebook:** `lesson2-unique-roles-practice.ipynb` (attached). Works in any notebook with PySpark 3.5+ (Databricks, Fabric, Glue, EMR, Jupyter, Colab…).
 
 ⏱️ ~10 min. Follow along in the thread 🧵
 

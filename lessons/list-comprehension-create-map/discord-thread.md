@@ -21,7 +21,7 @@ It's not magic. It's **three small Python ideas stacked together**, plus one Spa
 • what `*` does in a function call
 • `F.create_map`: a dict as a lookup column
 
-📓 **Grab the notebook:** `list-comprehension-create-map-practice.ipynb` (attached). Databricks Free Edition: **Workspace → Import → File**.
+📓 **Grab the notebook:** `list-comprehension-create-map-practice.ipynb` (attached). Works in any notebook with PySpark 3.5+ (Databricks, Fabric, Glue, EMR, Jupyter, Colab…).
 
 ⏱️ ~10 min. Basic Python is enough. 🧵
 
