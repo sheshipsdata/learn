@@ -1,7 +1,7 @@
 ━━━━━━━━ FORUM POST SETUP (not a message) ━━━━━━━━
 Channel: #code-practice (forum)
 Title: 📂 Reading files with messy names
-Tags: Beginner, PySpark, Databricks
+Tags: Beginner, PySpark
 Attach to the first message: messy-file-names-practice.ipynb
 Then paste each REPLY below as its own message in the post, in order.
 
@@ -17,13 +17,13 @@ Then paste each REPLY below as its own message in the post, in order.
 • skip junk files **with a reason**, never silently
 • write clean file names for whoever comes next
 
-📓 **Grab the notebook:** `messy-file-names-practice.ipynb` (attached). In Databricks Free Edition: **Workspace → Import → File**, then attach it to serverless compute.
+📓 **Grab the notebook:** `messy-file-names-practice.ipynb` (attached). Works in any notebook with PySpark 3.5+ (Databricks, Fabric, Glue, EMR, Jupyter, Colab…). A small table near the top says which folder to use on your platform.
 
 ⏱️ ~10 min. Basic Python is enough. Follow along in the post 🧵
 
 ━━━━━━━━ REPLY 1 ━━━━━━━━
 ### 1️⃣ The idea in plain terms
-A file name is **just text**, and code matches text **exactly**. On Databricks (and any Linux machine), `jobs.jsonl` and `jobs.JSONL` are **two different names**.
+A file name is **just text**, and code matches text **exactly**. On Linux, where nearly every data platform runs, and in cloud storage, `jobs.jsonl` and `jobs.JSONL` are **two different names**.
 
 The mess is normal. The danger is code that **skips a file quietly**.
 
